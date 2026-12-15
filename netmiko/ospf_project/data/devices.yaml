@@ -1,0 +1,21 @@
+equipements:
+  - nom: R1
+    device_type: cisco_ios
+  - nom: R2
+    device_type: cisco_ios
+  - nom: R3
+    device_type: cisco_ios
+  - nom: R4
+    device_type: cisco_ios
+  - nom: R5
+    device_type: cisco_ios
+  - nom: R6
+    device_type: cisco_ios
+  - nom: R7
+    device_type: cisco_ios
+  - nom: R8
+    device_type: cisco_ios
+  - nom: R9
+    device_type: cisco_ios
+  - nom: R10
+    device_type: cisco_ios

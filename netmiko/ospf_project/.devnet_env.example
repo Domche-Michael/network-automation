@@ -1,0 +1,5 @@
+# Copier ce fichier vers ~/.devnet_env et remplir les valeurs (ne jamais versionner le vrai fichier)
+# Une ligne par équipement : HOST_<NOM>, USER1_<NOM>, PASS_USER1_<NOM>
+HOST_R1=192.0.2.1
+USER1_R1=admin
+PASS_USER1_R1=changez-moi

@@ -1,0 +1,16 @@
+# Environnements Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets : ne jamais versionner
+.env
+*.pem
+*vault_pass*
+
+# Sauvegardes de configurations réseau (peuvent contenir des secrets)
+**/backups/*
+!**/backups/.gitkeep
+
+# Fichiers d'éditeur
+.vscode/
